@@ -81,8 +81,7 @@ instructions to a bot.
   `setState`) for plain-English queries, plus a cross-filter chart.
 - **Render** Blueprint for one-click deploy; every visitor gets a private demo shop.
 - **OpenAI Codex** wrote three independent held-out test sets and reviewed the code; a
-  red-team agent wrote proof-of-concept attacks that became regression tests. Built with
-  Claude Code.
+  red-team agent wrote proof-of-concept attacks that became regression tests.
 
 ## Challenges we ran into
 Our first detector matched attack phrases, and it scored perfectly on attacks we wrote. On

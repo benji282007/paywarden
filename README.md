@@ -404,7 +404,7 @@ Point a free uptime monitor at `/health` so it doesn't sleep.
   verification, Agent Toolkit tool definitions (mirrored).
 - **AI:** Google Gemini (free tier) for the support agent, the English-to-rule compiler and
   the optional intent judge. OpenAI Codex wrote the independent held-out test sets and
-  reviewed the code. Built with Claude Code.
+  reviewed the code.
 - **Model Context Protocol** TypeScript SDK (Streamable HTTP), Express, React, Vite,
   **AG Grid Enterprise** (audit log, filters, integrated charts), Render.
 
